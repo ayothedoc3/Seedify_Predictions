@@ -1,0 +1,18 @@
+node_modules
+.env
+coverage
+coverage.json
+typechain
+typechain-types
+
+# Hardhat files
+cache
+artifacts
+
+# Build artifacts
+dist
+build
+
+# Deployment files (comment out if you want to commit)
+deployments/localhost.json
+deployments/hardhat.json
